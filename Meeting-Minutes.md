@@ -1,0 +1,82 @@
+# Meeting Notes
+
+## SEPT 22, 2024
+**Attendance:** All  
+**Absent:** None  
+**Note taker:** Jonah
+
+### Notes:
+- **Tech Stack:**  
+  - React (Frontend)  
+  - Typescript (Backend)  
+  - MySQL (Database)  
+  - Docker (Container)  
+  - Python (Data Scraping)
+- Discussed action items
+- Created all user story first drafts
+- Finalized user story 1
+
+### Action Items:
+- To Do:  
+  - Code Management  
+  - Architecture Diagram  
+  - User Story Points Ranking  
+  - Risk Management  
+  - Sprint Plan  
+  - Setup Github/Code Environment  
+  - Gather Class Data  
+
+---
+
+## SEPT 23, 2024
+**Attendance:** Xavier, Dimitri  
+**Absent:** Vraj, Hassan, Carter, Jonah  
+**Note taker:** Aly
+
+### Notes:
+- Discussed and finalized user stories 2-5
+
+### Action Items:
+- Continue finalizing user stories
+
+---
+
+## SEPT 26, 2024
+**Attendance:** Vraj, Hassan, Carter, Jonah  
+**Absent:** Xavier  
+**Note taker:** Aly
+
+### Notes:
+- Discussed and finalized user stories 1-8
+- Finished but not finalized user stories 9-14
+
+### Action Items:
+- Finalize the remaining user stories
+
+---
+
+## SEPT 29, 2024
+**Attendance:** Xavier, Vraj, Hassan, Carter, Jonah  
+**Absent:** None  
+**Note taker:** Shivam
+
+### Notes:
+- Discussed and finalized user stories 9-14
+- Completed iteration 1 documentation
+
+### Action Items:
+- Finish the GitHub wiki and initialize starting code
+
+---
+
+## OCT 6, 2024
+**Attendance:** Aly, Vraj, Hassan, JC, Dimitri, Shivam, Xavier 
+**Absent:** 
+**Note taker:** Hassan
+
+### Notes:
+- Completed domain model
+- Completed ER diagram
+
+### Action Items:
+- Finish component diagram, class diagram, GitHub wiki 
