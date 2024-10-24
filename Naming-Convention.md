@@ -29,7 +29,7 @@ const myArray = ["apple", "banana", "pineapple"];
 ```
 
 ### 3. **Code Indentation**
-- Always use `tab` or 4 spaces for indentation of code blocks:
+- Always use `tab` or 2 spaces for indentation of code blocks (indent using spaces in VSCode, which is default):
 
 **Examples:**
 ```javascript
