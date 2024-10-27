@@ -80,3 +80,22 @@
 
 ### Action Items:
 - Finish component diagram, class diagram, GitHub wiki 
+
+---
+
+## OCT 27, 2024 (frontend)
+**Attendance:** Hassan, JC, Shivam, Xavier, Carter, Kaothar, Jonah, Vraj 
+**Absent:** 
+**Note taker:** Carter
+
+### Notes:
+- Discussed figma mockup progress as well as front-end prototypes being developed. 
+- Course prerequisites being met should be colour-coded instead of arrows
+- Multiple prototype changes discussed
+- Nav bar options discussed
+- tasks organized per person
+
+### Action Items:
+- Made goals for this sprint; register and login should be functional, create / edit timeline should be functional. Manually add all soen program for demo, not hooked up to backend
+
+---
