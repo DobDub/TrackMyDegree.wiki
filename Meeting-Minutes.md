@@ -83,10 +83,10 @@
 
 ---
 
-## OCT 27, 2024 (frontend)
+## OCT 27, 2024 
 **Attendance:** Hassan, JC, Shivam, Xavier, Carter, Kaothar, Jonah, Vraj 
 **Absent:** 
-**Note taker:** Carter
+**Note taker:** Carter, Hassan
 
 ### Notes:
 - Discussed figma mockup progress as well as front-end prototypes being developed. 
@@ -94,8 +94,11 @@
 - Multiple prototype changes discussed
 - Nav bar options discussed
 - tasks organized per person
+- completed sql initialization
+- completed sql database
+- discussed when and how to use docker to containerize 
 
 ### Action Items:
-- Made goals for this sprint; register and login should be functional, create / edit timeline should be functional. Manually add all soen program for demo, not hooked up to backend
+- Made goals for this sprint; register and login should be functional, create / edit timeline should be functional. Manually add all soen program for demo, not hooked up to backend, complete docker containerization
 
 ---
