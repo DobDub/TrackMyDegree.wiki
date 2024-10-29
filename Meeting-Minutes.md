@@ -102,3 +102,17 @@
 - Made goals for this sprint; register and login should be functional, create / edit timeline should be functional. Manually add all soen program for demo, not hooked up to backend, complete docker containerization
 
 ---
+
+## Oct 29, 2024
+**Attendance:** Xavier, JC, Jonah  
+**Absent:**  
+**Note Taker:** Xavier  
+
+### Notes:
+- discussed UI elements and what information will be shown in the course list page
+- worked on drag and drop feature for the timeline page
+
+### Action Items:
+- Continue working on assigned tasks
+
+---
