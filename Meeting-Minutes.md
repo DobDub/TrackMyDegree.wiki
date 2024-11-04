@@ -116,3 +116,15 @@
 - Continue working on assigned tasks
 
 ---
+
+## Nov 3, 2024
+**Attendance:** JC, Kaothar, Carter, Dimitri, Vraj, Xavier
+**Absent:** 
+**Note Taker:** Xavier 
+
+###Notes:
+- divided up work for the end of release 1
+- discussed testing and user logging
+
+### Action Items:
+- assigned tasks for testing, presentation preperation, CI, docker container, mockups, diagrams and archetecture, as well as continuously filling out the README and wiki
