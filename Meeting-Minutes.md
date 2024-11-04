@@ -118,9 +118,9 @@
 ---
 
 ## Nov 3, 2024
-**Attendance:** JC, Kaothar, Carter, Dimitri, Vraj, Xavier
-**Absent:** 
-**Note Taker:** Xavier 
+**Attendance:** JC, Kaothar, Carter, Dimitri, Vraj, Xavier  
+**Absent:**  
+**Note Taker:** Xavier  
 
 ### Notes:
 - divided up work for the end of release 1
