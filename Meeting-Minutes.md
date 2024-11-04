@@ -122,7 +122,7 @@
 **Absent:** 
 **Note Taker:** Xavier 
 
-###Notes:
+### Notes:
 - divided up work for the end of release 1
 - discussed testing and user logging
 
