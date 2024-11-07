@@ -128,3 +128,19 @@
 
 ### Action Items:
 - assigned tasks for testing, presentation preperation, CI, docker container, mockups, diagrams and archetecture, as well as continuously filling out the README and wiki
+
+---
+
+## Nov 6, 2024
+**Attendance:** JC, Kaothar, Carter, Dimitri, Xavier, Hassan, Shivam, Jonah, Gulnoor  
+**Absent:**  
+**Note Taker:** JC  
+
+### Notes:
+- discussed progress on Figma mockups, CI pipeline, front-end testing and back-end API. 
+- Did a run through of the requirements checklist.
+- Discussed updating wiki documentation. 
+- Assigned more tasks and organized future meetings.
+
+### Action Items:
+- Merged some PRs related to course data update, CI pipeline integration, front-end dev, front-end testing and backend API dev. 
