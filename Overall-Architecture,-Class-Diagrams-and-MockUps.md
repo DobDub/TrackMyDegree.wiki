@@ -104,3 +104,7 @@ Table Exemption{
 }
 
 ```
+
+# Mockups
+
+Mockup designs were made using Figma: [TrackMyDegree-Mockup](https://www.figma.com/design/sgd3C3BYEPqSounsuIq6Kp/TrackMyDegree?node-id=0-1&t=eBk2gECMGuouPf0m-1)
