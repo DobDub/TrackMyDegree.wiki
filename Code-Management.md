@@ -39,6 +39,9 @@ function onSubmit() {
 }
 ```
 
+# IDE
+We decided to develop using the industry standard VS-Code environment as it offers great versatility when it comes to extensions, plugins and version control integration.
+
 # Directory Structure
 Our project directory is organized in 2 main sections each representing the two main services that make up our application. They are split into front-end and back-end. The back-end also includes the database code since it is logical to associate those services together.
 
