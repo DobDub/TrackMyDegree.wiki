@@ -1,3 +1,12 @@
+## Rollout Strategy
+
+In order to deploy our application we wanted a versatile and intuitive platform that would easy to use. We are currently researching various options such as Digital Ocean, Heroku, Exoframe and Vercel. We are leaning towards the Vercel platform as it would be free to host our application. We plan on automatically deploying to Vercel with the use of a github actions workflow that will trigger a deployment every time we push to the main branch.
+
+### Issues with Hosting Platforms
+- Some issues were raised during research such as would we be able to deploy our back-end on Vercel? We found that some users were successful in hosting their back-end on Vercel but in some cases it was simpler to deploy using Heroku (this could also be a possibility for our application).
+- Vercel also does not offer direct docker image deployments which could be an issue as we are using docker to containerize our application. More information @ [Vercel Docker](https://vercel.com/guides/does-vercel-support-docker-deployments). A good alternative is [Exoframe](https://exoframejs.github.io/exoframe/) which offers hosting services for docker based applications. 
+
+
 ## Testing Framework: JEST
 
 We use the **JEST** framework as our primary testing tool for both the front-end and back-end components of our application.
