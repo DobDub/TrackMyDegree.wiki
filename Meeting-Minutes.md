@@ -141,6 +141,8 @@
 - Did a run through of the requirements checklist.
 - Discussed updating wiki documentation. 
 - Assigned more tasks and organized future meetings.
+- Diagnosed issues with docker
+- Completed signup/login routes
 
 ### Action Items:
 - Merged some PRs related to course data update, CI pipeline integration, front-end dev, front-end testing and backend API dev. 
