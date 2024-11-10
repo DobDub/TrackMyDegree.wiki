@@ -63,7 +63,7 @@ Currently we are implementing a protected route strategy. We also plan on enforc
 
 # Logging Infrastructure
 
-For our logging infrastructure we will be using Google Analytics as it provides detailed insights into user behaviour, is easy to integrate, and offers custom events tracking. It also has great documentation for any custom metrics we wish to track and great visualization tools for those metrics. 
+For our logging infrastructure we will be using PostHog as it provides detailed insights into user behaviour, is easy to integrate, and offers custom events tracking. It also has great documentation for any custom metrics we wish to track and great visualization tools for those metrics. 
 
 Another possible exploration would be using Heap which is a promising user logging tool. Considerations involving pricing and actual utility for our specific use case will be analyzed in the future. 
 
@@ -77,5 +77,3 @@ Additional benefits include alerts, tracing errors to the suspect commit that ca
 
 Sentry tracks common application performance metrics such as throughput, latency, page loading time, memory usage and leaks. It also allows you to triage underperforming services by offering analytics and any possible related errors linked to poor performance.
  
-# Code Coverage
-!!!!!Fill in when we have written more jest tests and we can run final coverage!!!!!
