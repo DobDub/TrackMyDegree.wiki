@@ -4,6 +4,11 @@
 - [Link to access the UML Diagram](https://drive.google.com/file/d/1Tz-5bPauTs9OHsdj9WokRqskaDVpIpW1/view?usp=drive_link)
 ![Domain Model Image](https://github.com/DobDub/TrackMyDegree/blob/main/Images/DomainModel.png?raw=true)
 
+# Architecture Diagram
+- [Link to access the Architecture Diagram](https://drive.google.com/file/d/1Tz-5bPauTs9OHsdj9WokRqskaDVpIpW1/view?usp=sharing)
+
+![TrackMyDegreeUMLs-Architecture-Diagram drawio](https://github.com/user-attachments/assets/33882e54-da5f-4e20-aa02-e4de52b5222c)
+
 # ER Diagram
 ![ER Diagram Image](https://github.com/DobDub/TrackMyDegree/blob/main/Images/ERDiagram.png?raw=true)
 
