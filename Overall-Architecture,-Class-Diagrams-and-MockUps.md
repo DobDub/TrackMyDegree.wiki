@@ -5,7 +5,7 @@
 ![Domain Model Image](https://github.com/DobDub/TrackMyDegree/blob/main/Images/DomainModel.png?raw=true)
 
 # Architecture Diagram
-- [Link to access the Architecture Diagram](https://drive.google.com/file/d/1Tz-5bPauTs9OHsdj9WokRqskaDVpIpW1/view?usp=sharing)
+- [Link to access the Architecture Diagram](https://app.diagrams.net/#G1Tz-5bPauTs9OHsdj9WokRqskaDVpIpW1#%7B%22pageId%22%3A%22eECf3dq_J2DfvkdtbF_Q%22%7D) 
 
 ![TrackMyDegreeUMLs-Architecture-Diagram drawio](https://github.com/user-attachments/assets/33882e54-da5f-4e20-aa02-e4de52b5222c)
 
