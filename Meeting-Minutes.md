@@ -146,3 +146,15 @@
 
 ### Action Items:
 - Merged some PRs related to course data update, CI pipeline integration, front-end dev, front-end testing and backend API dev. 
+
+## Nov 17, 2024
+**Attendance:** Hassan, Jonah, Kaothar
+**Absent:** 
+**Note taker:** Jonah
+
+### Notes:
+- Discussed backend/frontend integration.
+- Specified APIs required by frontend.
+- Discussed next user story to implement.
+
+### Action Items: Create routes, mockups, integrate authentication routes, cleanup branches.
