@@ -158,3 +158,18 @@
 - Discussed next user story to implement.
 
 ### Action Items: Create routes, mockups, integrate authentication routes, cleanup branches.
+
+---
+## DEC 17, 2024
+**Attendance:** Hassan, Jonah, Carter, Vraj, Kaothar, Xavier, Shivam, Pai
+**Absent:** 
+**Note taker:** Hassan
+
+### Notes:
+- Recap entire project for newcomer. 
+- Assigned redesign tasks for login, signup, user account
+- Discussed database changed
+
+### Action Items:
+- Recreate new ER diagram
+- Match frontend style to figma
