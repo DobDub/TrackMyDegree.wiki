@@ -28,3 +28,13 @@
 - **Mitigation Strategies**:
   - Implement a robust testing system focused on degree progress calculations, optimal course paths, and course information.
   - Establish a forum for users to report and discuss issues related to the application, which can then be used to identify and fix problems directly.
+
+## Outdated Course Information
+- **Risk Description**: The undergraduate calendar is updated every year. This is where program requirements, course pre/co requisites as well course credits are published by the university. If TrackMyDegree doesn't have up-to-date data, students degree planning would be jeopardized.
+- **Impact**: If students don't trust that the data on TrackMyDegree is always in sync with the latest university updates, the traction and reach would take a hit and our userbase would fall.   
+- **Mitigation Strategies**:
+	- Periodic Manual importing of updated data from university website
+	- Periodic automatic scraping of updated data from university website
+	- exposing our database to university admins that will keep our data up to date
+
+After meeting with our stakeholder, Associate Dean Ali Akgunduz, he advised that this burden could be delegated to the university. Thus ensuring that the same entity updating the undergraduate calendar would update TrackMyDegree's data in concurrency. Eliminating the human error from strategy 1 and eliminating the burden of maintaining the scraping script from strategy 2.
