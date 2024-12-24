@@ -22,33 +22,22 @@ Table "Degree" {
 }
 
 Table "Course" {
-  "code" VARCHAR(5) [not null]
-  "number" int [not null]
+  "code" VARCHAR(5) [pk]
   "credits" int [not null]
   "description" TEXT [not null]
-   Indexes {
-    (code, number) [pk]
-  }
+
 }
-
-
 
 Table "Requisite"{
   "id" VARCHAR(255) [pk]
   "code1" VARCHAR(5) [ref:- Course.code]
-  "number1" int [ref:- Course.number]
   "code2" VARCHAR(5) [ref:- Course.code]
-  "number2" int [ref:- Course.number]
   "type" enum('pre', 'co')
   
 }
 
-Table "CoursePool"{
-  "id" VARCHAR(255) [pk]
-  "name" TEXT [not null , unique]  
-}
 
-Table DegreeXCoursePool{
+Table "DegreeXCoursePool"{
   "id" VARCHAR(255) [pk]
   "degree" VARCHAR(255) [ref:- Degree.id]
   "coursepool" VARCHAR(255) [ref:- CoursePool.id]
@@ -59,38 +48,39 @@ Table DegreeXCoursePool{
   }
 }
 
-Table CourseXCoursePool{
+Table "CoursePool"{
   "id" VARCHAR(255) [pk]
-  "coursenumber" int [ref:- Course.number]
+  "name" TEXT [not null , unique]  
   "coursecode" VARCHAR(5) [ref:- Course.code]
-  "coursepool" VARCHAR(255) [ref:- CoursePool.id]
   Indexes {
-    (coursenumber, coursecode,coursepool) [unique]
+    (coursecode, name) [unique]
   }
 }
 
-Table User{
+Table "AppUser"{
   "id" VARCHAR(255) [pk]
-  "name" text [not null]
+  "email" VARCHAR(255)
+  "password" VARCHAR(255)
+  "firstName" text [not null]
+  "lastName" text [not null]
   "type" enum (student, advisor, admin) [not null]
 }
 
-Table Timeline{
+Table "Timeline"{
   "id" VARCHAR(255) [pk]
   "season" enum (fall, winter, summer1, summer2,"fall/winter", summer) [not null]
   "year" int [not null]
-  "coursenumber" int [ref:- Course.number]
   "coursecode" VARCHAR(5) [ref:- Course.code]
-  "user" VARCHAR(255) [ref:- User.id]
+  "user" VARCHAR(255) [ref:- AppUser.id]
   Indexes {
-    (user, coursecode, coursenumber, season, year) [unique]
+    (user, coursecode, season, year) [unique]
   }
 }
 
-Table Deficiency{
+Table "Deficiency"{
   "id" VARCHAR(255) [pk]
   "coursepool" VARCHAR(255) [ref:- CoursePool.id]
-  "user" VARCHAR(255) [ref:- User.id]
+  "user" VARCHAR(255) [ref:- AppUser.id]
   "creditsRequired" int [not null]
   Indexes {
     (user, coursepool) [unique]
@@ -98,13 +88,12 @@ Table Deficiency{
 }
 
 
-Table Exemption{
+Table "Exemption"{
   "id" VARCHAR(255) [pk]
-  "coursenumber" int [ref:- Course.number]
   "coursecode" VARCHAR(5) [ref:- Course.code]
-  "user" VARCHAR(255) [ref:- User.id]
+  "user" VARCHAR(255) [ref:- AppUser.id]
   Indexes {
-    (user, coursecode, coursenumber) [unique]
+    (user, coursecode) [unique]
   }
 }
 
