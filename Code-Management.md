@@ -38,7 +38,105 @@ function onSubmit() {
     //4 spaces
 }
 ```
+# Git Related Conventions
+### Effective Issue Management
 
+To ensure efficient issue tracking and maintain a focused development process, we follow these guidelines:
+
+**What constitutes an Issue?**
+
+Issues should represent significant items that require discussion, planning, and potentially substantial work. Examples include:
+
+*   **User Stories:** Descriptions of user needs and desired functionality.
+*   **Critical Bugs:** Errors that severely impact application functionality or user experience.
+*   **Feature Proposals:** Suggestions for new features or major enhancements.
+
+**Managing Smaller Tasks**
+
+For smaller tasks that contribute to a larger issue, we encourage the use of comments within the relevant issue. This keeps related work organized and avoids cluttering the issue tracker with minor items.
+
+**How to List Tasks in Comments:**
+
+This table demonstrates how to break down a larger issue into smaller, manageable tasks within a GitHub issue comment.
+
+| Status | Task Name             | Description                                                                  | Assigned To |
+| :----- | :-------------------- | :--------------------------------------------------------------------------- | :---------- |
+|☐| Design Login Form      | Create the HTML structure and basic styling for the login form.             | @octocat   |
+|⏳| Implement Input Validation | Add client-side validation for email and password fields.                      | @defunkt  |
+|☑| Connect to Backend API | Integrate the login form with the backend API for authentication.          | @github   |
+|🚫| Add Error Handling    | Implement error handling for invalid credentials and network issues.          | @octocat   |
+|☐| Write Unit Tests       | Write comprehensive unit tests for the login functionality.                     | @defunkt  |
+|☑| Update Documentation    | Update the project documentation with details about the new login feature. | @github   |
+
+**Explanation of Status Symbols:**
+
+*   ☐ Not Started
+*   ⏳ In Progress
+*   ☑ Completed
+*   🚫 Blocked
+
+
+**How to Use This in a GitHub Comment:**
+
+Simply copy and paste this Markdown table into a GitHub issue comment. GitHub will automatically render it as a formatted table. You can then edit the checkboxes, task names, descriptions, and assigned contributors directly within the comment.
+
+### Branching and Pull Request Strategy
+
+Our project utilizes a simple and consistent branching model:
+
+*   **`main`:** This branch represents the production-ready code deployed to the public. It must always be stable, bug-free, and deployable.
+*   **`dev`:** This branch serves as the integration branch for all new features and changes before release.
+
+**Workflow:**
+
+1.  Create a new feature branch (e.g., `feature/new-login`) from `dev`.
+2.  Develop and commit changes within the feature branch.
+3.  Create a Pull Request (PR) targeting the `dev` branch.
+4.  After code review and approval, merge the feature branch into `dev`.
+5.  Delete the feature branch.
+6.  When ready for release, merge `dev` into `main`.
+
+This workflow ensures a clean and manageable codebase, facilitating continuous integration and deployment.
+### Commit Message and Changelog Conventions
+
+To maintain a clear and traceable project history, we follow these conventions:
+
+**Linking to Issues:**
+
+All commits and Pull Requests (PRs) *must* be linked to a relevant issue using `#issue_number` (e.g., `#123`). This automatically connects the commit/PR to the issue on GitHub, providing a clear audit trail.
+
+**Commit Message Format:**
+
+Use the following format for commit messages:
+```
+<type>(<scope(optional)>): <short description>
+<longer description (optional)>
+```
+**Commit Types:**
+
+*   `feat`: A new feature
+*   `fix`: A bug fix
+*   `docs`: Documentation changes
+*   `style`: Code style changes (formatting, whitespace, etc.)
+*   `refactor`: Code refactoring (no new features or bug fixes)
+*   `test`: Adding or correcting tests
+*   `chore`: Other minor changes (dependencies, etc.)
+*   `ci`: Changes to CI configuration
+*   `build`: Changes to build process/dependencies
+*   `perf`: Performance improvements
+
+**Example:**
+
+feat(user-authentication): Implement password reset
+Added password reset functionality via email.
+
+**Breaking Changes:**
+
+Indicate breaking changes with `!` after the type/scope (e.g., `feat!: ...`) or by adding `BREAKING CHANGE:` to the commit message footer.
+
+**Benefits:**
+
+These conventions ensure clear communication, facilitate changelog generation, and improve project maintainability.
 # IDE
 
 We decided to develop using the industry standard VS-Code environment as it offers great versatility when it comes to extensions, plugins and version control integration.
