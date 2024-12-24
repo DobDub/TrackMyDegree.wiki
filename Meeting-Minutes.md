@@ -173,3 +173,44 @@
 ### Action Items:
 - Recreate new ER diagram
 - Match frontend style to figma
+---
+## DEC 23, 2024
+**Attendance:** Hassan, Shivam, Pai, Aly
+**Absent:** None
+**Note taker:** Aly
+### Notes
+
+**1. Database Schema Review:**
+
+*   **ER Diagram Revision:** Reviewed and revised the Entity-Relationship Diagram.
+    *   **User Table Attributes:** Added the following attributes to the `user` table:
+        *   `firstName`
+        *   `lastName`
+        *   `email`
+        *   `password`
+    *   **`coursePool` Table Removal:** Decided to remove the `coursePool` table and replace all references to it with the `name` attribute of the relevant entity.
+    *   **`courseXcoursePool` Table Renaming:** Decided to rename the `courseXcoursePool` table to `CoursePool`.
+
+**2. Backend Development Tasks:**
+
+*   Identified the following key backend tasks:
+    *   Reworking the database structure.
+    *   Exposing CRUD (Create, Read, Update, Delete) operations through APIs.
+    *   Implementing proper testing for API endpoints.
+    *   Implementing password hashing for security.
+    *   Adding database indexing for performance optimization.
+
+**3. GitHub Conventions:**
+*   The following guidelines were discussed to address the poor grade we took for trivial issues and commit logs
+*   For guidelines on managing issues, see our [Issue Tracking Conventions](https://github.com/DobDub/TrackMyDegree/wiki/Code-Management#effective-issue-management).
+*   For our branching and Pull Request strategy, refer to the [Branching and Pull Request Conventions](https://github.com/DobDub/TrackMyDegree/wiki/Code-Management#branching-and-pull-request-strategy).
+*   For details on commit message formatting and changelog generation, see the [Commit Message and Changelog Conventions](https://github.com/DobDub/TrackMyDegree/wiki/Code-Management#commit-message-and-changelog-conventions).
+
+**Action Items:**
+
+| Task                                 | Description                                                                                                                                                               | Assignee     |
+| :----------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :----------- |
+| Database Structure Modification       | Implement the discussed changes to the database schema, including removing the `coursePool` table, renaming `courseXcoursePool` to `CoursePool`, and adjusting related relationships. | @Aly-Hussein |
+| Migrate Testing to Docker Container | Create a dedicated Docker container for running tests, ensuring isolation and reproducibility. Configure CI/CD to use this container for automated testing.                    | @Dobub |
+| Database Documentation  | Write down a brief description of tables in the DB just in case anyone forgets the purpose of one of the tables   | @Aly-Hussein |
+| Expose CRUD Operations via APIs     | Implement API endpoints to expose CRUD (Create, Read, Update, Delete) operations for all relevant database tables, ensuring proper input validation and error handling.      | @Shiv2205 @Pai  |
