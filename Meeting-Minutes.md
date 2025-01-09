@@ -251,3 +251,25 @@ The team reviewed the feedback on Release 1 and identified several areas for imp
 | Re-enable Test Enforcement Action      | The team will re-enable the GitHub action that enforces passing tests before merging pull requests.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Unassigned       |
 | Populate DB |  Populate the DB with the scraped data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Unassigned         |
 | Scrape New Degree Data               | The team will scrape new degree data from the undergraduate calendar.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Unassigned       |
+
+---
+## Jan 9, 2025
+
+**Attendance:** Aly, Viraj, Hassan, Jonah, Kaothar, Xavier, JC, Carter, Gulnoor
+**Note taker:** Aly
+
+### Notes
+
+The meeting focused on the following key areas:
+
+*   **Git Conventions:** Discussion and clarification on branch naming conventions and the process for pushing changes to the `dev` branch.
+*   **Pull Request Review:** Review of the Pull Request for the Timeline feature.
+*   **Frontend API Requests:** Discussion of API requests needed by the frontend team and the immediate need to begin implementing these calls within the frontend application.
+*   **Team Standup:** A team standup was conducted to review individual progress and current tasks.
+*   **Figma Mockups:** Updates and progress on the Figma mockups were shared.
+
+### Action Items
+
+| Task                                   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Assignee    |
+| :------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- |
+| Fetch Possible Deficiencies         | Contact the stakeholder Associate Dean Dr. Ali Akgundz to fetch a list of all possible deficiencies| @Aly-Hussein|
