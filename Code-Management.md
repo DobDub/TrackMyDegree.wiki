@@ -86,15 +86,18 @@ Our project utilizes a simple and consistent branching model:
 
 *   **`main`:** This branch represents the production-ready code deployed to the public. It must always be stable, bug-free, and deployable.
 *   **`dev`:** This branch serves as the integration branch for all new features and changes before release.
-
 **Workflow:**
 
-1.  Create a new feature branch (e.g., `feature/new-login`) from `dev`.
-2.  Develop and commit changes within the feature branch.
-3.  Create a Pull Request (PR) targeting the `dev` branch.
-4.  After code review and approval, merge the feature branch into `dev`.
-5.  Delete the feature branch.
-6.  When ready for release, merge `dev` into `main`.
+1. Create a new feature branch (e.g., `feature/new-login`) from `dev`.
+
+    > **Note:** It is *highly recommended* to prefix branch names with a commit type followed by a forward slash. This helps categorize branches and makes it easier to understand their purpose. Examples: `feature/`, `bugfix/`, `refactor/`, `docs/`. See below for a list of common commit types.
+
+2. Develop and commit changes within the feature branch.
+3. Create a Pull Request (PR) targeting the `dev` branch.
+4. After code review and approval, merge the feature branch into `dev`.
+5. Delete the feature branch.
+6. When ready for release, merge `dev` into `main`.
+
 
 This workflow ensures a clean and manageable codebase, facilitating continuous integration and deployment.
 ### Commit Message and Changelog Conventions
