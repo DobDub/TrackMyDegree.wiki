@@ -1,6 +1,3 @@
-Creating a well-organized and visually appealing GitHub Wiki for your APIs is a great idea! Below is a structured and clean documentation format for your APIs. You can copy and paste this into your GitHub Wiki pages.
-
----
 
 # API Documentation
 
