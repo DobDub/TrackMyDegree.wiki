@@ -253,7 +253,3 @@ This document provides detailed information about the available APIs, their requ
     "type": "student"
 }
 ```
-
----
-
-This structure is clean, easy to navigate, and provides all the necessary details for each API endpoint. You can further enhance it with additional sections like error handling, rate limits, or authentication requirements if needed.
