@@ -276,7 +276,7 @@ The meeting focused on the following key areas:
 ---
 ## Feb 9, 2025
 
-**Attendance:** Viraj, Hassan, Jonah, Kaothar, Xavier, JC, Carter, Gulnoor, Pai
+**Attendance:** All
 **Note taker:** JC
 
 ### Notes
@@ -294,3 +294,25 @@ This meetings is a quick recap of the work done in release 2:
 | :------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- |
 | Deployment         | Deploy as soon as possible | @Vraj @Hassan @Jonah|
 | Contact advisors         | Email them | @JC|
+
+---
+## Feb 27, 2025
+
+**Attendance:** All except Aly
+**Note taker:** Pai
+
+### Notes
+
+Emergency meeting after receving release 2 grades:
+
+*   **Grade breakdown:** Lost a lot of mark because we don't have deployement figured out and we are receiving 0 feedback.
+*   **Git Conventions:** Same as before, push all commits to Beta-release and merge into main on a weekly basis.
+*   **Deployment:** Deployement is up, please spread the word and gather user feedback.
+*   **Testing** Frontend and backend testing script has been worked on.
+*   **Branch issue** Please delete your own branch after merging
+
+### Action Items
+
+| Task                                   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Assignee    |
+| :------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- |
+| Spread the our website to concordia students         | talk to people offline | @All |
