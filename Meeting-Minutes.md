@@ -338,3 +338,47 @@ This meeting focused on:
 | :------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- |
 | keep spread the our website to concordia students         | make people sign up for our website | @All |
 | timeline bug fix        | add the remove button | unassigned |
+
+---
+## Mar 15, 2025
+
+**Attendance:** All except Aly
+**Note taker:** Kaothar 
+
+### Notes
+
+This meeting focused on:
+
+*   **Timeline name not displayed correctly bug:** After inputting timeline name, it does not show in saved timelines page.
+*   **Active users:** We reached 100 signed up users! People are liking our product!
+*   **User feedback:** User pointed out that they have trouble with drag and drop features. Somehow it's lagging for a bit.
+*   **Git conventions:** Please first commit to dev-main, not to main directly.
+
+### Action Items
+
+| Task                                   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Assignee    |
+| :------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- |
+| timeline name bug         | someone please fix it | unassigned |
+| timeline drag and drog fix        | someone please look into the issue | unassigned |
+
+---
+## Mar 23, 2025
+
+**Attendance:** All except Aly
+**Note taker:** Dimitri 
+
+### Notes
+
+This meeting focused on:
+
+*   **Final stages** Now the website is 90% ready, not much coding is needed.
+*   **Active users:** Please we need to expand our users. Use the coding time to get more users to sign up
+*   **User feedback:** Another user took a look at our codebase and suggested us to use ESlint and Prettier to make the code nicer!
+*   **Git conventions:** Again, remember to remove branches when you merge
+
+### Action Items
+
+| Task                                   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Assignee    |
+| :------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- |
+| active users         | get more users to sign up! | unassigned |
+
