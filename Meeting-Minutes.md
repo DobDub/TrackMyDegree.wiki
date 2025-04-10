@@ -315,4 +315,26 @@ Emergency meeting after receving release 2 grades:
 
 | Task                                   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Assignee    |
 | :------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- |
-| Spread the our website to concordia students         | talk to people offline | @All |
+| Spread the our website to concordia students         | make people sign up for our website | @All |
+
+---
+## Mar 8, 2025
+
+**Attendance:** All except Aly
+**Note taker:** Carter 
+
+### Notes
+
+This meeting focused on:
+
+*   **Timeline page bug** Drag and drop is causing some issues, add a remove button for each course for now.
+*   **Active users:** We are getting some active users now! The progress is slow but steady.
+*   **Git Conventions** Please don't merge into main during the day, that will bring the deployment service down temporarily
+*   **Branch issue** Again, please delete your own branch after merging
+
+### Action Items
+
+| Task                                   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Assignee    |
+| :------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- |
+| keep spread the our website to concordia students         | make people sign up for our website | @All |
+| timeline bug fix        | add the remove button | unassigned |
