@@ -273,3 +273,24 @@ The meeting focused on the following key areas:
 | Task                                   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Assignee    |
 | :------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- |
 | Fetch Possible Deficiencies         | Contact the stakeholder Associate Dean Dr. Ali Akgundz to fetch a list of all possible deficiencies| @Aly-Hussein|
+---
+## Feb 9, 2025
+
+**Attendance:** Viraj, Hassan, Jonah, Kaothar, Xavier, JC, Carter, Gulnoor, Pai
+**Note taker:** JC
+
+### Notes
+
+This meetings is a quick recap of the work done in release 2:
+
+*   **Git Conventions:** All commits should now be pushed to beta-release.
+*   **Testing and CI/CD** Frontend and backend testing still needs a little work. CI/CD is mostly done by Hassan.
+*   **Deployment** Deployment needs to be done ASAP so we can gather user feedbacks.
+*   **Stakeholder** Stakeholders need to be contacted for feedback, for example advisors. 
+
+### Action Items
+
+| Task                                   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Assignee    |
+| :------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---------- |
+| Deployment         | Deploy as soon as possible | @Vraj @Hassan @Jonah|
+| Contact advisors         | Email them | @JC|
